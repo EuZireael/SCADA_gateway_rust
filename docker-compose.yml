@@ -42,7 +42,7 @@ services:
   # Два listener'а: PLAINTEXT kafka:9092 — внутри сети (шлюз), EXTERNAL 127.0.0.1:9094 — с хоста (не localhost: он может
   # разрешаться сначала в ::1, а порт проброшен только на IPv4).
   kafka:
-    image: apache/kafka:4.3.1
+    image: apache/kafka:4.4.0
     container_name: scada-rs-kafka
     environment:
       KAFKA_NODE_ID: 1
